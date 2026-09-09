@@ -1,7 +1,5 @@
 # AI Knowledge Assistant
 
-Small demo app to show the difference between a **raw LLM call** and a **LangChain RAG pipeline**.
-
 ## What it does
 
 - Upload PDF/TXT/CSV files
